@@ -1,0 +1,52 @@
+{{!-- SEO --}}
+<div class="page">
+
+  <div class="section-header">
+    <div class="rule"></div>
+    <h2>SEO &amp; Visibility</h2>
+    <p class="subtitle">Can people find you on Google? Once they do, does your site tell Google what it's about?</p>
+  </div>
+
+  <div class="metric-grid">
+    <div class="metric-card">
+      <p class="label">Title Tags</p>
+      <p class="value small">{{seo.title_status}}</p>
+      <p class="status {{seo.title_status_class}}">{{seo.title_detail}}</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">Meta Descriptions</p>
+      <p class="value small">{{seo.meta_status}}</p>
+      <p class="status {{seo.meta_status_class}}">{{seo.meta_detail}}</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">H1 Headings</p>
+      <p class="value small">{{seo.h1_status}}</p>
+      <p class="status {{seo.h1_status_class}}">{{seo.h1_detail}}</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">Image Alt Text</p>
+      <p class="value small">{{seo.alt_text_pct}}%</p>
+      <p class="status {{seo.alt_text_status_class}}">{{seo.alt_text_detail}}</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">Mobile-Friendly</p>
+      <p class="value small">{{seo.mobile_friendly}}</p>
+      <p class="status {{seo.mobile_friendly_status_class}}">Per Google's test</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">Google Business Profile</p>
+      <p class="value small">{{seo.gbp_status}}</p>
+      <p class="status {{seo.gbp_status_class}}">{{seo.gbp_detail}}</p>
+    </div>
+  </div>
+
+  <div class="plain-english">
+    <p class="label">What this means in plain English</p>
+    <p>{{seo.plain_english}}</p>
+  </div>
+
+  {{#if seo.local_visibility}}
+  <h3 style="margin-top: 24pt; margin-bottom: 8pt; font-size: 13pt;">Local visibility</h3>
+  <p style="font-size: 11pt; line-height: 1.55;">{{seo.local_visibility}}</p>
+  {{/if}}
+</div>

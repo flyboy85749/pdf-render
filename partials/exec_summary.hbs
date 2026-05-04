@@ -1,0 +1,66 @@
+{{!-- Executive Summary --}}
+<div class="page">
+
+  <div class="section-header">
+    <div class="rule"></div>
+    <h2>Executive Summary</h2>
+    <p class="subtitle">The short version, in case you only read one page.</p>
+  </div>
+
+  <p class="lead">
+    Hi {{first_name}},<br><br>
+    Thanks for letting me take an honest look at <span class="business-name">{{business_name}}</span> — <span class="url-mono">{{website_url}}</span>. {{exec_summary_intro}}
+  </p>
+
+  <div class="health-block">
+    <p class="label-eyebrow">Overall Site Health</p>
+    <div class="health-rating">
+      <div class="value {{healthClass overall_health}}">{{overall_health}}</div>
+      <div class="health-dots">
+        {{#each (healthDots overall_health)}}
+          <span class="dot{{#if filled}} filled-{{color}}{{/if}}"></span>
+        {{/each}}
+      </div>
+    </div>
+  </div>
+
+  <div class="headline-block">
+    <p class="label-eyebrow">The Headline</p>
+    <p>{{exec_summary_headline}}</p>
+  </div>
+
+  <div class="columns">
+    <div class="column working">
+      <h3>What's working</h3>
+      <ul>
+        {{#each whats_working}}
+          <li>{{this}}</li>
+        {{/each}}
+      </ul>
+    </div>
+    <div class="column attention">
+      <h3>What needs attention</h3>
+      <ul>
+        {{#each whats_needs_attention}}
+          <li>{{this}}</li>
+        {{/each}}
+      </ul>
+    </div>
+  </div>
+
+  <div class="fixes-preview">
+    <p class="label">Your Three Priority Fixes</p>
+    <ol>
+      <li>{{fix_1.title}} — {{fix_1.preview}}</li>
+      <li>{{fix_2.title}} — {{fix_2.preview}}</li>
+      <li>{{fix_3.title}} — {{fix_3.preview}}</li>
+    </ol>
+    <p class="pointer">Each one is broken down with full instructions on page 6.</p>
+  </div>
+
+  <div class="signature">
+    The rest of this report walks through what I checked and what I found. If anything is unclear or you want to talk through it, hit reply — I read every email myself.
+    <div class="signoff">— Bill</div>
+  </div>
+
+</div>

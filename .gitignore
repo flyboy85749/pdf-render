@@ -1,0 +1,19 @@
+/* node_modules 
+*/node_modules/
+/* dist
+*/dist/
+/* build
+*/build/* 
+.env
+*/.env  /* 
+.env.local
+*/.env.local/* 
+.env.development
+*/.env.development/* 
+.env.test
+*/.env.test/* 
+.env.production
+*/.env.production/* .vscode
+*/.vscode/* coverage
+*/coverage/* logs
+*/logs/* npm-debug.log*

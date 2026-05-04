@@ -1,0 +1,80 @@
+{{!-- Three Priority Fixes --}}
+<div class="page">
+
+  <div class="section-header">
+    <div class="rule"></div>
+    <h2>Your Three Priority Fixes</h2>
+    <p class="subtitle">If you do nothing else from this report, do these three things.</p>
+  </div>
+
+  <p class="fixes-intro">Ordered by impact-per-effort. The first one is meant to be a quick win you can act on this week.</p>
+
+  {{#with fix_1}}
+  <div class="fix-card">
+    <div class="number">1</div>
+    <div class="body">
+      <h3>{{title}}</h3>
+
+      <p class="subhead">What's happening now</p>
+      <p class="text">{{current_state}}</p>
+
+      <p class="subhead">What to do</p>
+      <p class="text">{{what_to_do}}</p>
+
+      <p class="subhead">Why it matters</p>
+      <p class="text">{{why_it_matters}}</p>
+
+      <div class="badges">
+        <span class="badge {{difficultyClass difficulty}}"><span class="key">Difficulty:</span>{{difficulty}}</span>
+        <span class="badge {{impactClass impact}}"><span class="key">Impact:</span>{{impact}}</span>
+      </div>
+    </div>
+  </div>
+  {{/with}}
+
+  {{#with fix_2}}
+  <div class="fix-card">
+    <div class="number">2</div>
+    <div class="body">
+      <h3>{{title}}</h3>
+
+      <p class="subhead">What's happening now</p>
+      <p class="text">{{current_state}}</p>
+
+      <p class="subhead">What to do</p>
+      <p class="text">{{what_to_do}}</p>
+
+      <p class="subhead">Why it matters</p>
+      <p class="text">{{why_it_matters}}</p>
+
+      <div class="badges">
+        <span class="badge {{difficultyClass difficulty}}"><span class="key">Difficulty:</span>{{difficulty}}</span>
+        <span class="badge {{impactClass impact}}"><span class="key">Impact:</span>{{impact}}</span>
+      </div>
+    </div>
+  </div>
+  {{/with}}
+
+  {{#with fix_3}}
+  <div class="fix-card">
+    <div class="number">3</div>
+    <div class="body">
+      <h3>{{title}}</h3>
+
+      <p class="subhead">What's happening now</p>
+      <p class="text">{{current_state}}</p>
+
+      <p class="subhead">What to do</p>
+      <p class="text">{{what_to_do}}</p>
+
+      <p class="subhead">Why it matters</p>
+      <p class="text">{{why_it_matters}}</p>
+
+      <div class="badges">
+        <span class="badge {{difficultyClass difficulty}}"><span class="key">Difficulty:</span>{{difficulty}}</span>
+        <span class="badge {{impactClass impact}}"><span class="key">Impact:</span>{{impact}}</span>
+      </div>
+    </div>
+  </div>
+  {{/with}}
+</div>

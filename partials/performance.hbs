@@ -1,0 +1,52 @@
+{{!-- Performance --}}
+<div class="page">
+
+  <div class="section-header">
+    <div class="rule"></div>
+    <h2>Performance</h2>
+    <p class="subtitle">How fast does your site load, and does it pass Google's Core Web Vitals?</p>
+  </div>
+
+  <div class="metric-grid">
+    <div class="metric-card">
+      <p class="label">Mobile PageSpeed</p>
+      <p class="value">{{performance.mobile_score}}<span style="font-size:14pt; color:var(--slate-400);"> / 100</span></p>
+      <p class="status {{performance.mobile_status_class}}">{{performance.mobile_status}}</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">Desktop PageSpeed</p>
+      <p class="value">{{performance.desktop_score}}<span style="font-size:14pt; color:var(--slate-400);"> / 100</span></p>
+      <p class="status {{performance.desktop_status_class}}">{{performance.desktop_status}}</p>
+    </div>
+  </div>
+
+  <div class="metric-grid three-col">
+    <div class="metric-card">
+      <p class="label">Largest Contentful Paint</p>
+      <p class="value small">{{performance.lcp}}</p>
+      <p class="status {{performance.lcp_status_class}}">Target: under 2.5s</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">Cumulative Layout Shift</p>
+      <p class="value small">{{performance.cls}}</p>
+      <p class="status {{performance.cls_status_class}}">Target: under 0.1</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">Total Page Weight</p>
+      <p class="value small">{{performance.page_weight}}</p>
+      <p class="status {{performance.weight_status_class}}">Recommended: under 3 MB</p>
+    </div>
+  </div>
+
+  <div class="plain-english">
+    <p class="label">What this means in plain English</p>
+    <p>{{performance.plain_english}}</p>
+  </div>
+
+  <h3 style="margin-top: 24pt; margin-bottom: 8pt; font-size: 13pt;">What's causing it</h3>
+  <ul class="issue-list">
+    {{#each performance.top_issues}}
+      <li>{{this}}</li>
+    {{/each}}
+  </ul>
+</div>

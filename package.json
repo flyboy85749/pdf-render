@@ -1,0 +1,18 @@
+{
+  "name": "audit-pdf-renderer",
+  "version": "1.0.0",
+  "description": "Renders Christian Web Developer audit reports as PDFs via Puppeteer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "handlebars": "^4.7.9",
+    "puppeteer": "^23.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,47 @@
+{{!-- Security & Technical Health --}}
+<div class="page">
+
+  <div class="section-header">
+    <div class="rule"></div>
+    <h2>Security &amp; Technical Health</h2>
+    <p class="subtitle">I scanned your site for active threats and checked the basics that protect your business and your visitors.</p>
+  </div>
+
+  <div class="metric-grid">
+    <div class="metric-card">
+      <p class="label">HTTPS / SSL</p>
+      <p class="value small">{{security.https_status}}</p>
+      <p class="status {{security.https_status_class}}">{{security.https_detail}}</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">SSL Labs Grade</p>
+      <p class="value small">{{security.ssl_grade}}</p>
+      <p class="status {{security.ssl_grade_status_class}}">{{security.ssl_grade_detail}}</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">Malware Scan</p>
+      <p class="value small">{{security.malware_status}}</p>
+      <p class="status {{security.malware_status_class}}">{{security.malware_detail}}</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">Outdated Software</p>
+      <p class="value small">{{security.outdated_status}}</p>
+      <p class="status {{security.outdated_status_class}}">{{security.outdated_detail}}</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">Security Headers</p>
+      <p class="value small">{{security.headers_count}}</p>
+      <p class="status {{security.headers_status_class}}">HSTS, CSP, X-Frame-Options, etc.</p>
+    </div>
+    <div class="metric-card">
+      <p class="label">Blacklist Status</p>
+      <p class="value small">{{security.blacklist_status}}</p>
+      <p class="status {{security.blacklist_status_class}}">{{security.blacklist_detail}}</p>
+    </div>
+  </div>
+
+  <div class="plain-english">
+    <p class="label">What this means in plain English</p>
+    <p>{{security.plain_english}}</p>
+  </div>
+</div>
